@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 680 680">
+  <!-- Логотип А.А. Овчинниковой — Юрист и медиатор -->
+  <!-- Цвета бренда: #2D3142 (тёмно-синий), #C9963A (золотой) -->
+
+  <!-- Белый фон -->
+  <circle cx="340" cy="340" r="336" fill="white"/>
+
+  <!-- Внешнее кольцо -->
+  <circle cx="340" cy="340" r="305" fill="none" stroke="#2D3142" stroke-width="7"/>
+  <!-- Внутреннее золотое кольцо -->
+  <circle cx="340" cy="340" r="291" fill="none" stroke="#C9963A" stroke-width="2.5"/>
+
+  <!-- Буква М: вертикальные штрихи -->
+  <line x1="188" y1="480" x2="188" y2="172" stroke="#2D3142" stroke-width="16" stroke-linecap="butt"/>
+  <line x1="492" y1="480" x2="492" y2="172" stroke="#2D3142" stroke-width="16" stroke-linecap="butt"/>
+
+  <!-- Буква М: диагональные штрихи -->
+  <line x1="188" y1="172" x2="340" y2="420" stroke="#2D3142" stroke-width="12" stroke-linecap="round"/>
+  <line x1="492" y1="172" x2="340" y2="420" stroke="#2D3142" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Золотые засечки на М (серифы) -->
+  <line x1="168" y1="172" x2="208" y2="172" stroke="#C9963A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="472" y1="172" x2="512" y2="172" stroke="#C9963A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="168" y1="480" x2="208" y2="480" stroke="#C9963A" stroke-width="5" stroke-linecap="round"/>
+  <line x1="472" y1="480" x2="512" y2="480" stroke="#C9963A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Шевроны ‹ › — две стороны, приходящие к согласию (символ медиации) -->
+  <!-- Левый шеврон ‹ -->
+  <polygon points="316,308 289,340 316,372 329,372 302,340 329,308" fill="#C9963A"/>
+  <!-- Правый шеврон › -->
+  <polygon points="364,308 391,340 364,372 351,372 378,340 351,308" fill="#C9963A"/>
+  <!-- Центральный ромб — точка соглашения -->
+  <polygon points="340,324 356,340 340,356 324,340" fill="#C9963A"/>
+
+  <!-- А.А. — инициалы -->
+  <text x="340" y="150"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="26"
+        fill="#C9963A"
+        letter-spacing="7"
+        font-style="italic">А . А .</text>
+
+  <!-- Разделительная линия -->
+  <line x1="210" y1="507" x2="470" y2="507" stroke="#C9963A" stroke-width="1.5"/>
+
+  <!-- Фамилия -->
+  <text x="340" y="530"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="21"
+        fill="#2D3142"
+        letter-spacing="3">ОВЧИННИКОВА</text>
+
+  <!-- Должность -->
+  <text x="340" y="556"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="13"
+        fill="#C9963A"
+        letter-spacing="5">ЮРИСТ · МЕДИАТОР</text>
+</svg>
